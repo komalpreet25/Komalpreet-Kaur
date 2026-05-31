@@ -32,7 +32,7 @@ I am actively learning through hands-on practice and small projects.
 
 ## 📌 Projects
 - Password Generator (Python)
-- Cyber Security Notes (In Progress)
+- AI Based Cyber Security Assistant
 
 ---
 
