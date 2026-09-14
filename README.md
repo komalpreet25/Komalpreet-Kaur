@@ -3,7 +3,7 @@ Personal Github profile of Komalpreet Kaur, BCA Cyber Security student
 # Hi, I'm Komalpreet Kaur 👋
 
 🎓 BCA Cyber Security Student  
-💻 Learning Python, Linux & Cyber Security Basics  
+💻 Learning Python, Linux , Networking & Cyber Security Basics  
 🚀 Aspiring Cyber Security Intern  
 
 ---
@@ -20,6 +20,7 @@ I am actively learning through hands-on practice and small projects.
 - Wireshark(Learning)
 - Excel
 - Networking Basics (Learning)
+- Git
 
 ---
 
