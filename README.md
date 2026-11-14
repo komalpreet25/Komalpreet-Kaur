@@ -51,7 +51,7 @@
 
 ### 🚀 Featured Project: WebVulnScanner
 
-> **[WebVulnScanner](https://github.com/komalpreet25/WebVulnScanner)** &mdash; An automated web application vulnerability auditing suite written in Python with a Tkinter GUI.
+> **[WebVulnScanner](https://github.com/komalpreet25/webvulnscan-project)** &mdash; An automated web application vulnerability auditing suite written in Python with a Tkinter GUI.
 
 - 💉 **SQL Injection:** Detects error-based SQL vulnerabilities across URL parameters and forms.
 - ⚡ **Cross-Site Scripting (XSS):** Automated reflected XSS payload injection and verification.
